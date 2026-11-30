@@ -58447,5 +58447,32 @@
     "final_bid": null,
     "closed_at": null,
     "auction_result": null
+  },
+  "79067756": {
+    "lot_number": "79067756",
+    "title": "2026 TOYOTA RAV4 WOODLAND  ",
+    "year": 2026,
+    "make": "TOYOTA",
+    "model": "RAV4",
+    "trim": "WOODLAND",
+    "damage": "SIDE",
+    "drive_status": "ENHANCED VEHICLES",
+    "has_keys": true,
+    "odometer": null,
+    "location": "TX - SAN ANTONIO",
+    "estimate": -1.0,
+    "url": "https://www.copart.com/lot/79067756/2026-toyota-rav4-woodland-tx-san-antonio",
+    "image_url": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/lpp/1126/ff8022bc5ad647fea344b4b7fd000132_thb.jpg",
+    "sale_date": null,
+    "is_nlr": false,
+    "target_price": 7000,
+    "last_bid": null,
+    "last_bid_status": null,
+    "alerted_closing": false,
+    "added_at": "2026-11-30T06:49:52.373563+00:00",
+    "bid_history": [],
+    "final_bid": null,
+    "closed_at": null,
+    "auction_result": null
   }
 }

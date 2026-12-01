@@ -58744,5 +58744,32 @@
     "final_bid": null,
     "closed_at": null,
     "auction_result": null
+  },
+  "78418896": {
+    "lot_number": "78418896",
+    "title": "2026 TOYOTA RAV4 PLUG-IN HYBRID XSE  ",
+    "year": 2026,
+    "make": "TOYOTA",
+    "model": "RAV4 PLUG-IN HYBRID",
+    "trim": "XSE",
+    "damage": "REAR END",
+    "drive_status": "RUNS AND DRIVES",
+    "has_keys": true,
+    "odometer": 2816.0,
+    "location": "CO - COLORADO SPRINGS",
+    "estimate": 54312.0,
+    "url": "https://www.copart.com/lot/78418896/2026-toyota-rav4-plug-in-hybrid-xse-co-colorado-springs",
+    "image_url": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/lpp/1126/cde58253d14a4855a3c2bf3433985da9_thb.jpg",
+    "sale_date": null,
+    "is_nlr": false,
+    "target_price": 7000,
+    "last_bid": null,
+    "last_bid_status": null,
+    "alerted_closing": false,
+    "added_at": "2026-12-01T14:52:39.993857+00:00",
+    "bid_history": [],
+    "final_bid": null,
+    "closed_at": null,
+    "auction_result": null
   }
 }

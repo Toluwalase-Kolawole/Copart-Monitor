@@ -61363,5 +61363,32 @@
     "final_bid": null,
     "closed_at": null,
     "auction_result": null
+  },
+  "81390536": {
+    "lot_number": "81390536",
+    "title": "2024 TOYOTA RAV4 HYBRID XLE  ",
+    "year": 2024,
+    "make": "TOYOTA",
+    "model": "RAV4 HYBRID",
+    "trim": "XLE",
+    "damage": "REAR END",
+    "drive_status": "ENHANCED VEHICLES",
+    "has_keys": false,
+    "odometer": 13171.0,
+    "location": "HI - HONOLULU",
+    "estimate": 34052.0,
+    "url": "https://www.copart.com/lot/81390536/2024-toyota-rav4-hybrid-xle-hi-honolulu",
+    "image_url": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/lpp/1226/9f7fd197d5f44b58977124b5ead95ff6_thb.jpg",
+    "sale_date": null,
+    "is_nlr": false,
+    "target_price": 7000,
+    "last_bid": null,
+    "last_bid_status": null,
+    "alerted_closing": false,
+    "added_at": "2026-12-12T13:59:17.335163+00:00",
+    "bid_history": [],
+    "final_bid": null,
+    "closed_at": null,
+    "auction_result": null
   }
 }

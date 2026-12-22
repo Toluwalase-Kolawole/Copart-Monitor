@@ -63010,5 +63010,32 @@
     "final_bid": null,
     "closed_at": null,
     "auction_result": null
+  },
+  "81389566": {
+    "lot_number": "81389566",
+    "title": "2025 TOYOTA RAV4 LE  ",
+    "year": 2025,
+    "make": "TOYOTA",
+    "model": "RAV4",
+    "trim": "LE",
+    "damage": "SIDE",
+    "drive_status": "RUNS AND DRIVES",
+    "has_keys": true,
+    "odometer": 12776.0,
+    "location": "GA - ATLANTA WEST",
+    "estimate": -1.0,
+    "url": "https://www.copart.com/lot/81389566/2025-toyota-rav4-le-ga-atlanta-west",
+    "image_url": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/lpp/1226/a49ba17f23a545f48cf6fbdcacfb752a_thb.jpg",
+    "sale_date": null,
+    "is_nlr": false,
+    "target_price": 7000,
+    "last_bid": null,
+    "last_bid_status": null,
+    "alerted_closing": false,
+    "added_at": "2026-12-22T13:38:56.694143+00:00",
+    "bid_history": [],
+    "final_bid": null,
+    "closed_at": null,
+    "auction_result": null
   }
 }

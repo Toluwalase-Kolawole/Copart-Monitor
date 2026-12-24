@@ -63685,5 +63685,32 @@
     "final_bid": null,
     "closed_at": null,
     "auction_result": null
+  },
+  "82190006": {
+    "lot_number": "82190006",
+    "title": "2025 TOYOTA RAV4 XSE  ",
+    "year": 2025,
+    "make": "TOYOTA",
+    "model": "RAV4",
+    "trim": "XSE",
+    "damage": "REAR END",
+    "drive_status": "ENGINE START PROGRAM",
+    "has_keys": true,
+    "odometer": 18544.0,
+    "location": "AK - ANCHORAGE",
+    "estimate": 39380.0,
+    "url": "https://www.copart.com/lot/82190006/2025-toyota-rav4-xse-ak-anchorage",
+    "image_url": "https://cs.copart.com/v1/AUTH_svc.pdoc00001/lpp/1226/f5ecb7c885104616a9938e1575321ac9_thb.jpg",
+    "sale_date": null,
+    "is_nlr": false,
+    "target_price": 7000,
+    "last_bid": null,
+    "last_bid_status": null,
+    "alerted_closing": false,
+    "added_at": "2026-12-24T09:55:42.314001+00:00",
+    "bid_history": [],
+    "final_bid": null,
+    "closed_at": null,
+    "auction_result": null
   }
 }
